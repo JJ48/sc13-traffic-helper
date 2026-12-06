@@ -1,0 +1,6 @@
+# The i686 runtime DLL (`crates/sim-runtime`) is loaded into SimCity.exe and
+# must not depend on VCRUNTIME140.dll / UCRT forwarders: link the CRT
+# statically. `tools/windows-phase0/msvc-env.ps1` passes the same flag through
+# CARGO_ENCODED_RUSTFLAGS (which overrides this table when set).
+[target.i686-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

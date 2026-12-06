@@ -1,0 +1,23 @@
+[workspace]
+resolver = "3"
+members = ["crates/traffic-solver", "crates/sim-runtime"]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.88"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+rayon = "1.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[profile.release]
+codegen-units = 1
+# Panics must unwind so the runtime DLL can keep `catch_unwind` barriers.
+panic = "unwind"
+debug = "line-tables-only"

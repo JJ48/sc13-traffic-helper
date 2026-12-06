@@ -1,0 +1,13 @@
+/target/
+**/*.rs.bk
+.DS_Store
+tmp/
+*.egb
+*.package
+*.dmp
+simcity_modders_archive.zip
+simcity_modders_archive/
+
+# Local probe captures, ETW traces and save backups (account data, game binaries)
+tools/windows-phase0/out/
+__pycache__/

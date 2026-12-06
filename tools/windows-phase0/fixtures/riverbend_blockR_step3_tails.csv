@@ -1,0 +1,5 @@
+tag,arm,trips_completed,trip_min_p50,trip_min_p75,trip_min_p90,trip_min_p95,trip_min_p99,share_over_180_min,share_over_360_min,trips_started,max_stopped_queue_mean,max_stopped_queue_p95,stopped_pct,stopped_share_per_sample_mean_pct,greens_ended,cars_per_ended_green_mean,cars_through_ended_greens,crossings_in_a_green,standing_share_top10_linkdirs,standing_share_top40_linkdirs,linkdirs_with_standing
+cap60-rcR1,tqr60_cc60_tx,38893,75,146,240,311,418,0.1848,0.0268,49267,130.42,306,64.32,60.78,23981,7.54,180817,182175,0.2777,0.5652,498
+cap60-rcHR1,tqh60_cc60_tx,37534,50,99,164,214,315,0.0802,0.0037,44645,77.28,212,61.39,53.17,22445,7.68,172378,173670,0.2837,0.5901,484
+cap60-rcHR2,tqh60_cc60_tx,39623,61,121,188,238,326,0.1129,0.0062,48136,113.25,288,64.33,56.39,22550,7.99,180174,181595,0.2729,0.5631,498
+cap60-rcR2,tqr60_cc60_tx,37731,67,130,219,291,432,0.1483,0.0231,45441,146.93,390,64.0,57.86,22141,7.46,165172,166490,0.2959,0.5798,485

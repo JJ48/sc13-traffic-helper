@@ -1,0 +1,21 @@
+[package]
+name = "traffic-solver"
+version = "0.1.0"
+description = "Pure-Rust traffic, OD and transit solver core for the SimCity (2013) overhaul runtime"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[dependencies]
+rayon.workspace = true
+serde = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+
+[features]
+default = []
+# JSON dump/replay of topology + dynamic snapshots (Phase 1 shadow-model replay).
+snapshot = ["dep:serde", "dep:serde_json"]
+
+[lints]
+workspace = true

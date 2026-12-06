@@ -1,0 +1,7 @@
+tag,arm,trips_completed,trip_min_p50,trip_min_p75,trip_min_p90,trip_min_p95,trip_min_p99,share_over_180_min,share_over_360_min,trips_started,max_stopped_queue_mean,max_stopped_queue_p95,stopped_pct,stopped_share_per_sample_mean_pct,greens_ended,cars_per_ended_green_mean,cars_through_ended_greens,crossings_in_a_green,standing_share_top10_linkdirs,standing_share_top40_linkdirs,linkdirs_with_standing
+cap30-FH1,tqh_cc30_tx,38549,58,111,193,258,397,0.1158,0.0151,44439,119.86,289,60.56,54.52,22223,7.92,176006,177418,0.3148,0.6207,497
+cap30-FHS1,tqhs_cc30_tx,39454,53,106,171,224,400,0.0875,0.0119,47363,104.01,269,59.35,51.45,28259,6.87,194139,195467,0.3049,0.5932,497
+cap30-FH2,tqh_cc30_tx,37100,55,113,203,259,441,0.1244,0.0184,44110,131.75,313,61.52,54.24,21795,7.62,166078,167579,0.3075,0.6202,501
+cap30-FHS2,tqhs_cc30_tx,38565,51,99,180,237,372,0.0992,0.0113,45904,86.28,213,55.91,49.55,29155,6.93,202044,203405,0.2375,0.5475,513
+cap30-FH3,tqh_cc30_tx,37472,50,94,164,216,340,0.0809,0.0081,44788,85.43,233,58.38,52.32,22303,7.71,171956,173689,0.2585,0.5482,501
+cap30-FHS3,tqhs_cc30_tx,37391,58,117,196,249,399,0.1222,0.0132,43926,99.72,263,57.76,51.04,28516,6.65,189631,190877,0.3217,0.6218,500

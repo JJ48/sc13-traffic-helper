@@ -1,0 +1,5 @@
+tag,arm,fps,vh,trips,trip_mean_min,trip_p50_min,cost_07,cost_08,cost_19,cars_per_green,standing_car_h,moving_car_h,exit_car_h,exit_standing_car_h,hangs,window_h
+cap30-CR,tcr_cc30_tx,30.0,54236,33950,119.6,75,1.12,1.15,1.24,6.73,36260,18006,4264,2519,1,30
+cap30-CF,tcf_cc30_tx,30.0,27177,37360,65.5,43,5.30,5.20,5.30,7.76,16407,10780,279,26,0,30
+cap30-TR,tctr_cc30_tx,30.0,59217,33893,126.4,82,1.26,1.19,1.11,6.77,39625,19632,4620,2686,0,30
+cap30-TF,tctf_cc30_tx,29.99,39385,37968,87.4,55,4.92,4.92,5.16,7.79,26011,13365,463,65,1,30
